@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/
+casmi/
+*.parquet
+*.csv
+*.npy
+*.npz
+*.pkl
+*.pt
+*.zip

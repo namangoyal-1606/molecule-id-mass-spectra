@@ -1,0 +1,5 @@
+numpy
+pyarrow
+pandas
+rdkit
+torch
